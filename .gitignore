@@ -37,8 +37,12 @@ build/
 .env.local
 .env.*.local
 application-local.properties
+application.properties
 
 ### Sensitive Files ###
 *.key
 *.pem
 secrets/
+
+### Documentation Files ###
+GITHUB_SETUP.md
