@@ -51,7 +51,7 @@ Before you begin, ensure you have the following installed:
 ### 2. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/engr-muhammad-mansoor/Telegram-Bots.git
 cd Telegram-Bots
 ```
 
